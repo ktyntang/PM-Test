@@ -8,8 +8,8 @@ const subtitle =
 	"Access global markets with advanced trading tools, competitive spreads, and institutional grade execution.";
 const primaryButtonText = "Start Trading";
 const secondaryButtonText = "Try Demo Account";
-const onPrimaryClick = () => console.log("Start Trading clicked");
-const onSecondaryClick = () => console.log("Try Demo Account clicked");
+const onClickCTA1 = () => console.log("Start Trading clicked");
+const onClickCTA2 = () => console.log("Try Demo Account clicked");
 const heroImage = <img src={Phones} alt='Phones displaying app' className='min-w-96' />;
 
 export const HeroSection = () => {
@@ -44,10 +44,10 @@ export const HeroSection = () => {
 						<p className='mx-auto max-w-md text-xl text-white'>{subtitle}</p>
 
 						<div className='flex flex-col items-center gap-6 md:flex-row'>
-							<Button variant='primary' onClick={onPrimaryClick}>
+							<Button variant='white' onClick={onClickCTA1}>
 								{primaryButtonText}
 							</Button>
-							<Button variant='secondary' onClick={onSecondaryClick}>
+							<Button variant='transparent' onClick={onClickCTA2}>
 								{secondaryButtonText}
 							</Button>
 						</div>

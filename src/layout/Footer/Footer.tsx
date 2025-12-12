@@ -144,7 +144,7 @@ export const Footer = () => {
 			)}
 
 			{/* Main Footer Content */}
-			<div className='container mx-auto flex flex-col gap-0 px-0 md:flex-row md:gap-16'>
+			<div className='container mx-auto flex flex-col gap-0 px-0 md:flex-row md:gap-16 lg:px-16'>
 				{/* Logo and Disclaimer Section */}
 				<div className='flex-1 p-8 md:px-0 md:py-12'>
 					<img src={Logo} alt='Premier Markets Logo' className='mb-4 h-8 md:h-11' />
