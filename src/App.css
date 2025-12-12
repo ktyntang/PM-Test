@@ -3,11 +3,17 @@
 	font-family: "Urbanist", sans-serif;
 }
 
-a {
-	font-weight: 400;
-	color: inherit;
-	text-decoration: inherit;
-}
 a:hover {
 	color: red;
+}
+
+button {
+	font-family: inherit;
+	background-color: none;
+	cursor: pointer;
+	transition: border-color 0.25s;
+}
+button:focus,
+button:focus-visible {
+	outline: none;
 }

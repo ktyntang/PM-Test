@@ -2,7 +2,7 @@ import { ReactNode } from "react";
 import { ApplePay, Mastercard, PayPal, Skrill, Visa } from "src/assets/icons/payment";
 import { Facebook, Instagram, LinkedIn, Twitter, YouTube } from "src/assets/icons/social";
 import { Logo } from "src/assets/misc";
-import Icon from "src/components/Icon/Icon";
+import Icon from "src/components/general/Icon/Icon";
 
 export interface FooterLink {
 	id: string;

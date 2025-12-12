@@ -1,22 +1,19 @@
 import cn from "src/utils/cn";
 
-const Icon = ({
-	src,
-	alt,
-	size = "md",
-	className,
-}: {
+type IconProps = {
 	src: string;
 	alt: string;
 	size?: "xs" | "sm" | "md" | "lg";
 	/**
-	 * - "xs" = 16px
-	 * - "sm" = 20px
-	 * - "md" = 24px
-	 * - "lg" = 32px
+	 * - `"xs"` = 16px
+	 * - `"sm"` = 20px
+	 * - `"md"` = 24px
+	 * - `"lg"` = 32px
 	 */
 	className?: string;
-}) => (
+};
+
+const Icon = ({ src, alt, size = "md", className }: IconProps) => (
 	<img
 		src={src}
 		alt={alt}
